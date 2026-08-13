@@ -80,11 +80,8 @@ whatsapp-gdrive-bot/
 │   ├── drive.js           # Google Drive API wrapper
 │   ├── commands.js        # Bot commands handler
 │   ├── auth.js            # Google OAuth authentication
-│   ├── utils.js           # Utility functions
+│   ├── constants.js       # Constants & config
 │   └── logger.js          # Logging system
-│
-├── config/
-│   └── constants.js       # Constants & config
 │
 └── .gitignore
 ```

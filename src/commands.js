@@ -200,7 +200,7 @@ class CommandHandler {
         `Used: ${usedGB} GB\n` +
         `Limit: ${limitGB} GB\n` +
         `Usage: ${quota.percentage}%\n\n` +
-        `${"█".repeat(Math.round(quota.percentage / 5))}${"░".repeat(20 - Math.round(quota.percentage / 5))}`
+        `${'█'.repeat(Math.round(quota.percentage / 5))}${'░'.repeat(20 - Math.round(quota.percentage / 5))}`
       );
     } catch (error) {
       logger.error('cmdStats error:', error.message);
