@@ -1,0 +1,13 @@
+node_modules/
+.env
+token.json
+credentials.json
+.wwebjs_cache/
+.wwebjs_auth/
+*.log
+dist/
+build/
+.DS_Store
+tempfile*
+.vscode/
+.idea/
